@@ -14,8 +14,8 @@ This document describes in short the usage of the current development state (pre
 You're here because you want to switch from WPML to MLP. This is a complex process of data modulation. The process
 is splittet into two parts:
  
- 1) **Export** this part will generate a XML file for every language your site manages.
- 2) **Import** each of these XML files has to be imported separately into the new site (blog) inside of a prepared multisite
+ 1. **Export** this part will generate a XML file for every language your site manages.
+ 2. **Import** each of these XML files has to be imported separately into the new site (blog) inside of a prepared multisite
   installation
   
 In order to avoid side-effects we suggest to split these both steps to two separate WordPress installations. E.g. your original
