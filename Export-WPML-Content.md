@@ -8,3 +8,15 @@ Do a export of your wpml content is very easy with our WordPress Plugin wpml2mlp
 5. Thats it! Now you can import your content into a Multisite with a configured MultilingualPress.
 
 
+**Step 1.**
+![screen1](https://cloud.githubusercontent.com/assets/809219/21809750/517d4010-d749-11e6-8e36-5f33bed2188a.jpg)
+![screen1 1](https://cloud.githubusercontent.com/assets/809219/21809749/5161083c-d749-11e6-9b98-3155a5d91b58.jpg)
+
+**Step 2.**
+![screen2](https://cloud.githubusercontent.com/assets/809219/21809751/518fb7ea-d749-11e6-8862-61775ef24391.jpg)
+
+**Step 3.**
+![screen3](https://cloud.githubusercontent.com/assets/809219/21809752/5191d2e6-d749-11e6-86f4-c48bb2edac97.jpg)
+
+**Step 4.**
+![screen4](https://cloud.githubusercontent.com/assets/809219/21809753/51954a20-d749-11e6-95d2-35100f1060df.jpg)
