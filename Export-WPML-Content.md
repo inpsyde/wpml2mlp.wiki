@@ -1,11 +1,15 @@
-Do a export of your wpml content is very easy with our WordPress Plugin wpml2mlp!
+##Easy Export
 
-1. Download the Plugin & activate them
-2. Goto Tools -> Export. Here you 'll see a new tab-navigation Export / WPML Export. 
-   Click on the tab "WPML Export"
-3. Here you see all your Languages. You can export a single lang or export all as bulk.
-4. Now you can click the download link to get your xml export file or click update, to run a new export.
-5. Thats it! Now you can import your content into a Multisite with a configured MultilingualPress.
+Export all content of every language is very easy. The export will create a single XML-File for every language and store it into `wp-content/uploads/wpml2mlp`. 
+
+Start an export.
+1. Goto Tools -> Export. Here you see a tab-navigation Export / WPML Export. 
+   switch to tab "WPML Export"
+3. Here you see all your Languages. You can export a single language or performe a bulk export for all.
+4. After the export files are created you can download the xml-file or click update, to run a new export.
+5. Thats it! 
+
+[Next: Import the content into MultilingualPress.](https://github.com/inpsyde/wpml2mlp/wiki/How-to-use#import)
 
 
 **Step 1.**
