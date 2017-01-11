@@ -37,10 +37,6 @@ non-default theme besides MultilingualPress, WPML to MPL and WPML. (You should e
 setup the language-linking in the MultilingualPress settings
 * Make sure your original site is available via HTTP from the importing system.
 
-## Export
-Go to your origin site and use the export function of WPML to MLP. This will create the XML-Files like `wpml_export_en_US.xml`
-and `wpml_export_es_ES.xml`. This process might take some (a lot of) time. We're working on a CLI interface for that.
-
 ## Import
 The following descriptions assumes that you set up a multisite with these sites:
  * `example.dev` for `en_US`
