@@ -44,6 +44,6 @@ non-default theme besides MultilingualPress, WPML to MPL and WPML. (You should e
 setup the language-linking in the MultilingualPress settings
 * Make sure your original site is available via HTTP from the importing system.
 
-
+---
 
 [Getting Started With WPML Export](https://github.com/inpsyde/wpml2mlp/wiki/Export-WPML-Content)
