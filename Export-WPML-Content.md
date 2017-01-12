@@ -13,13 +13,22 @@ Start an export.
 [Next: Import the content into MultilingualPress.](https://github.com/inpsyde/wpml2mlp/wiki/How-to-use#import)
 
 
-**Step 1. Switch to Tools -> WPML Export**
+**Switch to Tools -> WPML Export**
+
 ![screen1](https://cloud.githubusercontent.com/assets/809219/21809750/517d4010-d749-11e6-8e36-5f33bed2188a.jpg)
 ![screen1 1](https://cloud.githubusercontent.com/assets/809219/21809749/5161083c-d749-11e6-9b98-3155a5d91b58.jpg)
 ![screen2](https://cloud.githubusercontent.com/assets/809219/21809751/518fb7ea-d749-11e6-8862-61775ef24391.jpg)
 
-**Step 3. Export your content**
+
+**Export your content**
+
 ![screen3](https://cloud.githubusercontent.com/assets/809219/21809752/5191d2e6-d749-11e6-86f4-c48bb2edac97.jpg)
 
-**Step 4.Be happy :)**
+
+**Be happy :)**
+
 ![screen4](https://cloud.githubusercontent.com/assets/809219/21809753/51954a20-d749-11e6-95d2-35100f1060df.jpg)
+
+---
+[Next: Import the content into MultilingualPress.](https://github.com/inpsyde/wpml2mlp/wiki/How-to-use#import)
+
