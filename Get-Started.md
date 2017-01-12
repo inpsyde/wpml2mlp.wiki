@@ -2,8 +2,9 @@
 
 * [Prerequisites](#prerequisites)
 * [Export wpml as Single XML-Files](https://github.com/inpsyde/wpml2mlp/wiki/Export-WPML-Content)
-* [Import the XML with WPCLI](#import)
-* [Import the XML with the WordPress Importer](#import_wpimporter) 
+* Import a wpml Export into a MultilingualPress Multisite
+   * [Import via wpcli](https://github.com/inpsyde/wpml2mlp/wiki/Import-a-wpml-Export-into-a-MultilingualPress-Multisite#import-via-wpcli) - _the prefered way!_
+   * [Import via WordPress Importer](https://github.com/inpsyde/wpml2mlp/wiki/Import-a-wpml-Export-into-a-MultilingualPress-Multisite#import-via-wordpress-importer) - _the elaborate way but it works_ 
 
 ---
 
