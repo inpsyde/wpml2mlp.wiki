@@ -1,6 +1,6 @@
 ##Easy Export
 
-Export all content of every language is very easy. The export will create a single XML-File for every language and store it into `wp-content/uploads/wpml2mlp`. 
+Export all content of every language is very easy. The export will create a single XML-File for every language and store it into `wp-content/uploads/wpml2mlp`. The export will only work in a single WordPress installation. Create the Multisite after the export of all languages.
 
 Start an export.
 
