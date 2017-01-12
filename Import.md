@@ -59,4 +59,4 @@ To automate table-coping we provide a plugin https://github.com/inpsyde/wp-db-to
 $ wp db_table wp_table wp_2_table --content
 ```
 
-#Import via WordPress Importer
+##Import via WordPress Importer
