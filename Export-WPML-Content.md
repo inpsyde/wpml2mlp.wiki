@@ -8,9 +8,7 @@ Start an export.
    switch to tab "WPML Export"
 3. Here you see all your Languages. You can export a single language or performe a bulk export for all.
 4. After the export files are created you can download the xml-file or click update, to run a new export.
-5. Thats it! 
-
-[Next: Import the content into MultilingualPress.](https://github.com/inpsyde/wpml2mlp/wiki/How-to-use#import)
+5. That's it!
 
 
 **Switch to Tools -> WPML Export**
