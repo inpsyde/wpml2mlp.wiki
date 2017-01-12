@@ -3,7 +3,7 @@ To import your content you have two options. The first one is to use WP-CLI. [WP
 
 
 * [Import via wpcli](#import-via-wpcli) - _the prefered way!_
-* [Import via WordPress Importer](iImport_via_wordpress_importer) - _the bad way but it works_
+* [Import via WordPress Importer](iImport_via_wordpress_importer) - _the elaborate way but it works_
 
 ---
 
