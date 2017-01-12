@@ -1,10 +1,11 @@
+##Easy Export
+
 ### Preparation
 
 * Install WPML to MLP by checking out this github repository. After that, change to the plugin directory and run
 `$ composer install --prefer-dist --optimize-autoloader --no-dev`.
 
 
-##Easy Export
 Export all content of every language is very easy. The export will create a single XML-File for every language and store it into `wp-content/uploads/wpml2mlp`. The export will only work in a single WordPress installation. Create the Multisite after the export of all languages.
 
 Start an export.
