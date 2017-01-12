@@ -16,7 +16,7 @@ To import your content you have two options. The first one is to use WP-CLI. [WP
 3. Create/setup a WordPress multisite and install MultilingualPress networkwide. Create a site for each language and setup the language-linking in the MultilingualPress settings
 4. Make sure your original site is available via HTTP from the importing system.
 
-
+###Start the import
 The following descriptions assumes that you set up a multisite with these sites:
  * `example.dev` for `en_US`
  * `es.exampe.dev` for `es_ES`
@@ -78,6 +78,7 @@ $ wp db_table wp_table wp_2_table --content
 2. Install the Plugin [WordPress Importer](https://de.wordpress.org/plugins/wordpress-importer/)
 4. Make sure your original site is available via HTTP from the importing system.
 
+###Start the import
 Activate the plugin [WordPress Importer](https://de.wordpress.org/plugins/wordpress-importer/) network wide. Switch to the site wich language you want import. Goto `Tools->Import->WordPress` upload your wpml export, click import. After this all post of this language will importerd. Do this for all your languages.
 
 You have all content at every language impoerted? Now you can connect the languages. Goto a post, page or coustom posttype and scroll to the translation metabox, click on the button Change relationship, chose "Select existing post …", chose the right translation an and save this.
