@@ -33,5 +33,7 @@ Start an export.
 ![screen4](https://cloud.githubusercontent.com/assets/809219/21809753/51954a20-d749-11e6-95d2-35100f1060df.jpg)
 
 ---
-[Next: Import the content into MultilingualPress.](https://github.com/inpsyde/wpml2mlp/wiki/How-to-use#import)
+* **Next:** Import the content into MultilingualPress.
+   * [Import via wpcli](https://github.com/inpsyde/wpml2mlp/wiki/Import-a-wpml-Export-into-a-MultilingualPress-Multisite#import-via-wpcli)
+   * [Import via WordPress Importer](https://github.com/inpsyde/wpml2mlp/wiki/Import-a-wpml-Export-into-a-MultilingualPress-Multisite#import-via-wordpress-importer)
 
