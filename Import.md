@@ -9,7 +9,7 @@ To import your content you have two options. The first one is to use WP-CLI. [WP
 
 ###Preparation
 
-1. Install WPML to MLP by checking out this github repository. After that, change to the plugin directory and run $ composer install --prefer-dist --optimize-autoloader --no-dev.
+1. Install WPML to MLP by checking out this github repository. After that, change to the plugin directory and run `$ composer install --prefer-dist --optimize-autoloader --no-dev`.
 2. Create a directory log/ inside your wp-content directory and make sure PHP process user has write access to it
 3. Create/setup a WordPress multisite and install MultilingualPress networkwide. Create a site for each language and setup the language-linking in the MultilingualPress settings
 4. Make sure your original site is available via HTTP from the importing system.
