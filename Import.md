@@ -45,7 +45,7 @@ Start import to blog 2[es_ES]? [yes]
 This will import everything and link it to the english content. It will create another report file. But for every following
 import (if you have more than two languages) you can still use the first report file.
 
-## Things that gets handled and those that gets not
+### Things that gets handled and those that gets not
 The plugin export and import every WordPress default data structure like posts, pages, categories, tags, metas and _users_.
 If you use plugins that creates custom tables (e.g. WooCommerce) you have to copy these tables manually to every new site.
 ID references in these Tables must be updated following the ID map in the report file. In `bin/` there's a script that creates
