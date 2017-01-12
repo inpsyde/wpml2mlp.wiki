@@ -74,14 +74,14 @@ $ wp db_table wp_table wp_2_table --content
 
 1. Install WPML to MLP by checking out this github repository. After that, change to the plugin directory and run `$ composer install --prefer-dist --optimize-autoloader --no-dev`.
 3. Setup a WordPress Multisite & install the Plugin [MultilingualPress](#https://de.wordpress.org/plugins/multilingual-press/)
-4. Setup for every language a site at your Multisite an connect the languages
+4. Setup for every language a site at your Multisite and connect the languages
 2. Install the Plugin [WordPress Importer](https://de.wordpress.org/plugins/wordpress-importer/)
 4. Make sure your original site is available via HTTP from the importing system.
 
 ###Start the import
 Activate the plugin [WordPress Importer](https://de.wordpress.org/plugins/wordpress-importer/) network wide. Switch to the site wich language you want import. Goto `Tools->Import->WordPress` upload your wpml export, click import. After this all post of this language will importerd. Do this for all your languages.
 
-You have all content at every language impoerted? Now you can connect the languages. Goto a post, page or coustom posttype and scroll to the translation metabox, click on the button Change relationship, chose "Select existing post …", chose the right translation an and save this.
+You have all content at every language impoerted? Now you can connect the languages post per post. Goto a post, page or coustom posttype and scroll to the translation metabox, click on the button `Change relationship`, chose `Select existing post …`, chose the right translation an and save this.
 
 ![bildschirmfoto 2017-01-12 um 09 47 43](https://cloud.githubusercontent.com/assets/809219/21882914/db52659a-d8ac-11e6-9a56-1eb2f433cc8f.png)
 ![bildschirmfoto 2017-01-12 um 09 47 43](https://cloud.githubusercontent.com/assets/809219/21883116/d0723e56-d8ad-11e6-9ada-7060a74f2bc9.png)
