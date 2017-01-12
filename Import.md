@@ -1,4 +1,13 @@
-# Import
+#Import a wpml Export into a MultilingualPress Multisite
+To import your content you have two options. The first one is to use WP-CLI. [WP-CLI](http://wp-cli.org/) is a set of command-line tools for managing WordPress installations. You can update plugins, configure multisite installs and much more, without using a web browser. The second option is to use the [WordPress Importer](https://de.wordpress.org/plugins/wordpress-importer/). On this you have to connect the Languages manually!
+
+
+* [Import via wpcli](#import-via-wpcli) - _the prefered way!_
+* [Import via WordPress Importer](iImport_via_wordpress_importer) - _the bad way but it works_
+
+---
+
+##Import via wpcli
 The following descriptions assumes that you set up a multisite with these sites:
  * `example.dev` for `en_US`
  * `es.exampe.dev` for `es_ES`
@@ -49,3 +58,5 @@ To automate table-coping we provide a plugin https://github.com/inpsyde/wp-db-to
 ```
 $ wp db_table wp_table wp_2_table --content
 ```
+
+#Import via WordPress Importer
