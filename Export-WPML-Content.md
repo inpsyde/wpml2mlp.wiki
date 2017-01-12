@@ -1,4 +1,4 @@
-## Preparation
+### Preparation
 
 * Install WPML to MLP by checking out this github repository. After that, change to the plugin directory and run
 `$ composer install --prefer-dist --optimize-autoloader --no-dev`.
