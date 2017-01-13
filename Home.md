@@ -10,7 +10,7 @@
 
 ---
 
-This document describes in short the usage of the current development state (pre 2.0.0).
+This document describes in short the usage of the current development state (pre 2.0.0). You can watch the wpml2mlp screencast (only in german) https://vimeo.com/199317177
 
 ## Prerequisites
 
