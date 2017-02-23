@@ -33,12 +33,12 @@ $ tail -f /path/to/wp-content/log/w2m-import-{DATE}.log
 ```
 
 This process will, at the end, generate a report file inside the `wp-content/log` directory. This file is important for
-all the following imports. (E.g. `wp-contnet/log/w2m-import-report-1456761758.json`).
+all the following imports. (E.g. `wp-content/log/w2m-import-report-1456761758.json`).
 
 Now import the second language:
 
 ```
-$ wp w2m import /path/to/wpml_export_es_ES.xml --url=es.example.dev --map_file=/path/to/wp-contnet/log/w2m-import-report-1456761758.json
+$ wp w2m import /path/to/wpml_export_es_ES.xml --url=es.example.dev --map_file=/path/to/wp-content/log/w2m-import-report-1456761758.json
 Start import to blog 2[es_ES]? [yes]
 ```
 This will import everything and link it to the english content. It will create another report file. But for every following
@@ -53,7 +53,7 @@ the SQL update command call the script like so:
 
 ```
 $ cd bin/
-$ ./sql-replacement-query.php wp_3_woocommerce_orders product_id post < wp-contnet/log/w2m-import-report-1456761758.json > update.sql
+$ ./sql-replacement-query.php wp_3_woocommerce_orders product_id post < wp-content/log/w2m-import-report-1456761758.json > update.sql
 ```
 
 This will generate a file `update.sql` that can be passed to your database like so:
